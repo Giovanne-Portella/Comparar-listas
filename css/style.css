@@ -689,33 +689,161 @@ td > div,
 
 /* ── Responsive ──────────────────────────────────────────────────────────────── */
 @media (max-width: 768px) {
+    body {
+        padding: 8px;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .header h1 {
+        font-size: 1.6em;
+    }
+
+    .header p {
+        font-size: 0.85em;
+        margin-top: 4px;
+    }
+
+    .tabs {
+        flex-direction: row;
+    }
+
+    .tab {
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+
+    .tab-content {
+        padding: 15px;
+    }
+
     .input-section {
         grid-template-columns: 1fr;
+        gap: 8px;
     }
 
     .swap-container {
         padding-top: 0;
+    }
+
+    .swap-btn {
         transform: rotate(90deg);
     }
 
-    .tabs {
-        flex-direction: column;
+    .swap-btn:hover {
+        transform: rotate(270deg);
     }
 
     .stats-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 14px;
+    }
+
+    .stat-value {
+        font-size: 1.6em;
     }
 
     .button-group {
         flex-direction: column;
+        width: 100%;
+    }
+
+    .button-group button {
+        width: 100%;
+        text-align: center;
+    }
+
+    #results-container {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+        min-width: 520px;
+    }
+
+    th,
+    td {
+        padding: 10px 8px;
+        font-size: 13px;
     }
 
     .history-stats {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .header {
-        flex-direction: column;
-        gap: 15px;
+    .history-header {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .history-item {
+        padding: 15px;
+    }
+
+    .notification {
+        right: 10px;
+        left: 10px;
+        max-width: none;
+        top: 10px;
+        transform: translateY(-120px);
+    }
+
+    .notification.show {
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 1.25em;
+    }
+
+    .header p {
+        display: none;
+    }
+
+    .tab {
+        font-size: 12px;
+        padding: 10px 6px;
+    }
+
+    .tab-content {
+        padding: 12px;
+    }
+
+    textarea {
+        height: 160px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .stat-value {
+        font-size: 1.4em;
+    }
+
+    .filter-buttons {
+        gap: 6px;
+    }
+
+    .filter-btn {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    .col-copy-btn {
+        display: none;
     }
 }
